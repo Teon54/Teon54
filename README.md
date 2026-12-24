@@ -1,24 +1,18 @@
-# 💫 About Me:
-🌱 I’m currently learning php and laravel
+# Hi, I'm Sajjad Mohammadi 👋
 
+Backend developer based in **Zanjan, Iran**, with nearly 5 years of experience building web applications with **Laravel** and **PHP**.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/sajad._.024) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sajjad-mohammadi-7b3851299) 
+I work with **Docker** and **Redis** in my day-to-day development, and I'm building **[TeronX](https://teronx.com)**. On the frontend side, I also work with **React**, **Vue**, and **Next.js** when a project calls for it.
 
-# 💻 Tech Stack:
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=teon54&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=teon54&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=teon54&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## 🛠 Tech Stack
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=teon54&theme=chalk&no-frame=false&no-bg=true&margin-w=4)
+- **Backend:** PHP · Laravel
+- **Tools & Infrastructure:** Docker · Redis · Git
+- **Frontend:** React · Vue · Next.js · JavaScript
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## 🔗 Links
 
----
-[![](https://visitcount.itsvg.in/api?id=teon54&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- 🌐 Website: [teronx.com](https://teronx.com)
+- 💼 Ponisha: [ponisha.ir/profile/teon54](https://ponisha.ir/profile/teon54)
+- 💼 LinkedIn: [sajjad-mohammadi](https://linkedin.com/in/sajjad-mohammadi-7b3851299)
+- 📷 Instagram: [@sajad._.024](https://instagram.com/sajad._.024)
